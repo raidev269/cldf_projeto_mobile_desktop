@@ -1,0 +1,64 @@
+{
+  "usuarios_demo": [
+    {
+      "role": "servidor",
+      "nome": "Servidor Demo",
+      "email": "servidor@cldf.leg.br",
+      "senha": "cldf123"
+    },
+    {
+      "role": "gestor",
+      "nome": "Gestor Demo",
+      "email": "gestor@cldf.leg.br",
+      "senha": "cldf123"
+    }
+  ],
+  "projetos_de_lei": [
+    {
+      "id": "PL 1.245/2025",
+      "t": "Programa Distrital de Educação",
+      "s": "Em comissão"
+    },
+    {
+      "id": "PL 0.872/2025",
+      "t": "Acessibilidade em prédios públicos",
+      "s": "Aguardando votação"
+    },
+    {
+      "id": "PL 2.310/2024",
+      "t": "Hortas comunitárias nas escolas",
+      "s": "Aprovado em 1º turno"
+    }
+  ],
+  "cursos_padrao": [
+    {
+      "t": "Como nasce uma lei",
+      "p": "todos",
+      "d": "Introdução ao processo legislativo."
+    },
+    {
+      "t": "Redação legislativa",
+      "p": "Servidores",
+      "d": "Técnica de redação de proposições."
+    },
+    {
+      "t": "LGPD no serviço público",
+      "p": "Servidores",
+      "d": "Tratamento seguro de dados pessoais."
+    }
+  ],
+  "eventos_iniciais": [
+    {
+      "t": "Audiência pública: educação no DF",
+      "pub": "Geral",
+      "data": "",
+      "desc": "Participe e envie sua pergunta."
+    }
+  ],
+  "noticias_iniciais": [
+    {
+      "t": "Plataforma CLDF Cidadã no ar",
+      "desc": "Educação, transparência e participação em um só lugar."
+    }
+  ]
+}

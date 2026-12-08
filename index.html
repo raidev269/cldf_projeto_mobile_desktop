@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+
+<html lang="pt-BR" data-theme="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLDF Cidadã – Educação, transparência e participação</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bar" role="toolbar" aria-label="Barra de acessibilidade">
+<b>Acessibilidade</b>
+<button onclick="fonte(-1)" aria-label="Diminuir fonte">A-</button>
+<button onclick="fonte(0)" aria-label="Fonte padrão">A</button>
+<button onclick="fonte(1)" aria-label="Aumentar fonte">A+</button>
+<button onclick="tema('claro')" id="t-claro">Claro</button>
+<button onclick="tema('escuro')" id="t-escuro">Escuro</button>
+<button onclick="tema('contraste')" id="t-contraste">Alto contraste</button>
+<button onclick="ler()" id="b-ler" aria-pressed="false">Leitor</button>
+<button onclick="document.querySelector('[vw-access-button]')?.click()">LIBRAS</button>
+<button onclick="voz()" id="b-voz" aria-pressed="false">Voz</button>
+</div>
+<header class="top">
+<a class="logo" href="#/"><i>CL</i><span>CLDF Cidadã<small>Educação, transparência e participação</small></span></a>
+<nav id="nav" aria-label="Principal"></nav>
+<span id="user"></span>
+<a class="btn ouv" href="#" onclick="ouv();return false">Ouvidoria</a>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer>CLDF Cidadã · Protótipo acadêmico UnDF · Raíssa dos Santos de Carvalho e Pietra Cardoso Barros</footer>
+
+<dialog id="dlg"><form method="dialog" style="padding:1.2rem">
+<h2 style="margin-top:0">Ouvidoria e atendimento ao cidadão</h2>
+<p>Registre elogio, sugestão, reclamação ou denúncia.</p>
+<label for="ouv-t">Mensagem</label><textarea id="ouv-t" rows="4"></textarea>
+<p class="msg" id="ouv-m"></p>
+<p><button class="btn" value="x" onclick="enviaOuv(event)">Enviar</button> <button class="btn line">Fechar</button></p>
+</form></dialog>
+
+<div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+<script src="app.js"></script>
+</body>
+</html>
